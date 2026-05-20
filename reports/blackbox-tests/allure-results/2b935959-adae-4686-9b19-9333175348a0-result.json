@@ -1,0 +1,65 @@
+{
+    "name": "homeMenuOpensPokedexScreen",
+    "start": 1779285509799,
+    "stop": 1779285513238,
+    "stage": "finished",
+    "description": "Проверяет основной сценарий перехода с главного экрана в список покемонов через пункт меню Pokedex.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "2b935959-adae-4686-9b19-9333175348a0",
+    "historyId": "5159c2080ea949bfa020d71590c3c11d",
+    "fullName": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest.homeMenuOpensPokedexScreen",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex.blackbox"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "homeMenuOpensPokedexScreen"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Переход из Home в Pokedex"
+        },
+        {
+            "name": "epic",
+            "value": "Сценарные black-box тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Основные пользовательские маршруты через Ui Automator"
+        }
+    ]
+}

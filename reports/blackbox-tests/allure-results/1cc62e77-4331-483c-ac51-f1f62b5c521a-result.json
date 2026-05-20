@@ -1,0 +1,65 @@
+{
+    "name": "unsupportedGenerationIsNotShown",
+    "start": 1779285489566,
+    "stop": 1779285497935,
+    "stage": "finished",
+    "description": "Проверяет, что в списке поколений пользователь не видит неподдерживаемое поколение Generation IX после открытия фильтра поколений.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "1cc62e77-4331-483c-ac51-f1f62b5c521a",
+    "historyId": "b383d5a791bfaea215c7af707960405d",
+    "fullName": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest.unsupportedGenerationIsNotShown",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex.blackbox"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "unsupportedGenerationIsNotShown"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Ошибочный сценарий: неподдерживаемое поколение отсутствует"
+        },
+        {
+            "name": "epic",
+            "value": "Сценарные black-box тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Основные пользовательские маршруты через Ui Automator"
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "name": "newsCardOpensNewsDetailsScreen",
+    "start": 1779285505608,
+    "stop": 1779285509789,
+    "stage": "finished",
+    "description": "Проверяет, что пользователь может открыть экран детальной новости с главного экрана приложения.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "c902932d-607c-48a1-93fa-6237086c5f81",
+    "historyId": "9774e2633f739dae5fd41018d6dd033f",
+    "fullName": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest.newsCardOpensNewsDetailsScreen",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex.blackbox"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "newsCardOpensNewsDetailsScreen"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Переход из Home в новость"
+        },
+        {
+            "name": "epic",
+            "value": "Сценарные black-box тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Основные пользовательские маршруты через Ui Automator"
+        }
+    ]
+}
