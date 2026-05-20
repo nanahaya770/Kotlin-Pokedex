@@ -1,0 +1,65 @@
+{
+    "name": "menuRecyclerViewIsVisible",
+    "start": 1779282357040,
+    "stop": 1779282358272,
+    "stage": "finished",
+    "description": "Проверяет, что список разделов главного меню виден на экране.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "56593251-82ab-457e-9ec2-2f2367c02c5b",
+    "historyId": "e7ee8c47a7256c4d980efbf0867d28f7",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.menuRecyclerViewIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "menuRecyclerViewIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение меню разделов"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}

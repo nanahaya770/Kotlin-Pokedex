@@ -1,0 +1,65 @@
+{
+    "name": "newsRecyclerViewIsVisible",
+    "start": 1779282358282,
+    "stop": 1779282359505,
+    "stage": "finished",
+    "description": "Проверяет, что лента новостей отображается на главном экране.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "22c03dbf-2fa4-400f-94ed-0a7cc790af39",
+    "historyId": "fc6732ec6d6ee68cd33c5eb43f0552cd",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.newsRecyclerViewIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "newsRecyclerViewIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение ленты новостей"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}

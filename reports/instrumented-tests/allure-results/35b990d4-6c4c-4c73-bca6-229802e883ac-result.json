@@ -1,0 +1,65 @@
+{
+    "name": "clickingSpeedDialExpandsActions",
+    "start": 1779282339140,
+    "stop": 1779282340973,
+    "stage": "finished",
+    "description": "Проверяет, что нажатие на SpeedDial раскрывает дополнительные кнопки действий.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "35b990d4-6c4c-4c73-bca6-229802e883ac",
+    "historyId": "42846a38c0902864d47eefe8d3cd912a",
+    "fullName": "dev.marcosfarias.pokedex.PokedexScreenTest.clickingSpeedDialExpandsActions",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "clickingSpeedDialExpandsActions"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Раскрытие FAB-кнопки"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран списка покемонов (Pokedex)"
+        }
+    ]
+}

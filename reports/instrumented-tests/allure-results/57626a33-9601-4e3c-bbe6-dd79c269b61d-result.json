@@ -1,0 +1,65 @@
+{
+    "name": "appBarIsVisibleWithPokemonName",
+    "start": 1779282342294,
+    "stop": 1779282343645,
+    "stage": "finished",
+    "description": "Проверяет, что AppBar с именем покемона отображается на экране детальной карточки.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "57626a33-9601-4e3c-bbe6-dd79c269b61d",
+    "historyId": "baf9d78cb93c97289440221467408d39",
+    "fullName": "dev.marcosfarias.pokedex.DashboardScreenTest.appBarIsVisibleWithPokemonName",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "appBarIsVisibleWithPokemonName"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение AppBar с именем покемона"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран детальной карточки покемона (Dashboard)"
+        }
+    ]
+}

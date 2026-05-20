@@ -1,0 +1,65 @@
+{
+    "name": "searchBarIsDisplayedWithPlaceholderText",
+    "start": 1779282354465,
+    "stop": 1779282355726,
+    "stage": "finished",
+    "description": "Проверяет, что строка поиска отображается с корректным placeholder-текстом.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "e45036ee-2a44-4d80-9a53-a78ee51b1e1a",
+    "historyId": "6ee18eb83354baee7dac6bd2d0a2f4e6",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.searchBarIsDisplayedWithPlaceholderText",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "searchBarIsDisplayedWithPlaceholderText"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение строки поиска"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}
