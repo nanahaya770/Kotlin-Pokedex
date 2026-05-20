@@ -1,0 +1,65 @@
+{
+    "name": "viewPagerIsVisible",
+    "start": 1779282343660,
+    "stop": 1779282344953,
+    "stage": "finished",
+    "description": "Проверяет, что ViewPager с содержимым вкладок виден на экране детальной карточки покемона.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "4763d02e-bef2-45b0-a547-354b5055b8f7",
+    "historyId": "cfa0ac694262a290dd134d4eb00e61b0",
+    "fullName": "dev.marcosfarias.pokedex.DashboardScreenTest.viewPagerIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "viewPagerIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение ViewPager с содержимым вкладок"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран детальной карточки покемона (Dashboard)"
+        }
+    ]
+}
