@@ -4,6 +4,7 @@ plugins {
     id("kotlin-parcelize")
     id("kotlin-kapt")
     id("androidx.navigation.safeargs.kotlin")
+    id("io.qameta.allure") version "2.11.2"
 }
 apply(from = "../ktlint.gradle.kts")
 
@@ -36,6 +37,11 @@ android {
     }
     buildFeatures {
         viewBinding = true
+    }
+    testOptions {
+        unitTests.all {
+            it.systemProperty("allure.results.directory", "${rootProject.rootDir}/reports/unit-tests")
+        }
     }
     namespace = "dev.marcosfarias.pokedex"
 }
@@ -77,6 +83,7 @@ dependencies {
 
     // Test
     testImplementation("junit:junit:4.13.2")
+    testImplementation("io.qameta.allure:allure-junit4:2.24.0")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
     androidTestImplementation("com.android.support.test.espresso:espresso-contrib:3.0.2")
