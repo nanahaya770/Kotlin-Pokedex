@@ -1,0 +1,65 @@
+{
+    "name": "homeScreenShowsMainContent",
+    "start": 1779285497990,
+    "stop": 1779285500324,
+    "stage": "finished",
+    "description": "Проверяет, что после запуска приложения пользователь видит главный экран, заголовок, строку поиска и меню разделов.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "e7384388-408b-4efa-8059-f7507b7c3d53",
+    "historyId": "3bcb67d79b59c858ea29170a24376546",
+    "fullName": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest.homeScreenShowsMainContent",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex.blackbox"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "homeScreenShowsMainContent"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Запуск приложения и отображение Home"
+        },
+        {
+            "name": "epic",
+            "value": "Сценарные black-box тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Основные пользовательские маршруты через Ui Automator"
+        }
+    ]
+}
