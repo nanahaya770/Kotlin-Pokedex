@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HomeFragment.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.home</a> &gt; <span class="el_source">HomeFragment.kt</span></div><h1>HomeFragment.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.home
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Observer
+import androidx.recyclerview.widget.DividerItemDecoration
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.LinearLayoutManager
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.databinding.FragmentHomeBinding
+import dev.marcosfarias.pokedex.model.Menu
+import dev.marcosfarias.pokedex.model.News
+import dev.marcosfarias.pokedex.utils.PokemonColorUtil
+import org.koin.androidx.viewmodel.ext.android.viewModel
+
+<span class="nc" id="L19">class HomeFragment : Fragment() {</span>
+
+<span class="nc" id="L21">    private val homeViewModel: HomeViewModel by viewModel()</span>
+    private var viewBinding: FragmentHomeBinding? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+<span class="nc" id="L29">        return inflater.inflate(R.layout.fragment_home, container, false)</span>
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+<span class="nc" id="L33">        super.onViewCreated(view, savedInstanceState)</span>
+<span class="nc bnc" id="L34" title="All 4 branches missed.">        activity?.window?.statusBarColor = PokemonColorUtil(view.context).convertColor(R.color.red)</span>
+
+<span class="nc" id="L36">        viewBinding = FragmentHomeBinding.bind(view)</span>
+
+<span class="nc bnc" id="L38" title="All 4 branches missed.">        viewBinding?.recyclerViewMenu?.layoutManager = GridLayoutManager(context, 2)</span>
+
+<span class="nc bnc" id="L40" title="All 4 branches missed.">        viewBinding?.recyclerViewNews?.layoutManager = LinearLayoutManager(context)</span>
+
+<span class="nc bnc" id="L42" title="All 4 branches missed.">        viewBinding?.recyclerViewNews?.addItemDecoration(</span>
+<span class="nc" id="L43">            DividerItemDecoration(</span>
+<span class="nc" id="L44">                context,</span>
+<span class="nc" id="L45">                DividerItemDecoration.VERTICAL</span>
+            )
+        )
+
+<span class="nc" id="L49">        homeViewModel.getListMenu().observe(viewLifecycleOwner, Observer {</span>
+<span class="nc" id="L50">            val items: List&lt;Menu&gt; = it</span>
+<span class="nc bnc" id="L51" title="All 4 branches missed.">            viewBinding?.recyclerViewMenu?.adapter = MenuAdapter(items, view.context)</span>
+<span class="nc" id="L52">        })</span>
+
+<span class="nc" id="L54">        homeViewModel.getListNews().observe(viewLifecycleOwner, Observer {</span>
+<span class="nc" id="L55">            val items: List&lt;News&gt; = it</span>
+<span class="nc bnc" id="L56" title="All 4 branches missed.">            viewBinding?.recyclerViewNews?.adapter = NewsAdapter(items, view.context)</span>
+<span class="nc" id="L57">        })</span>
+<span class="nc" id="L58">    }</span>
+
+    override fun onDestroyView() {
+<span class="nc" id="L61">        viewBinding = null</span>
+<span class="nc" id="L62">        super.onDestroyView()</span>
+<span class="nc" id="L63">    }</span>
+
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

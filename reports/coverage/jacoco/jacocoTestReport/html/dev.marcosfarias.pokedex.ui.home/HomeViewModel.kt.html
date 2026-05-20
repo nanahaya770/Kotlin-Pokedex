@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HomeViewModel.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.home</a> &gt; <span class="el_source">HomeViewModel.kt</span></div><h1>HomeViewModel.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.home
+
+import androidx.lifecycle.LiveData
+import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.ViewModel
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.model.Menu
+import dev.marcosfarias.pokedex.model.News
+
+<span class="fc" id="L10">class HomeViewModel : ViewModel() {</span>
+
+<span class="fc" id="L12">    private val listMenu = MutableLiveData&lt;List&lt;Menu&gt;&gt;()</span>
+<span class="fc" id="L13">    private val listNews = MutableLiveData&lt;List&lt;News&gt;&gt;()</span>
+
+    fun getListMenu(): LiveData&lt;List&lt;Menu&gt;&gt; {
+<span class="fc" id="L16">        listMenu.value = listOf(</span>
+<span class="fc" id="L17">            Menu(id = 1, name = R.string.menu_item_1, color = R.color.lightTeal),</span>
+<span class="fc" id="L18">            Menu(id = 1, name = R.string.menu_item_2, color = R.color.lightRed),</span>
+<span class="fc" id="L19">            Menu(id = 1, name = R.string.menu_item_3, color = R.color.lightBlue),</span>
+<span class="fc" id="L20">            Menu(id = 1, name = R.string.menu_item_4, color = R.color.lightYellow),</span>
+<span class="fc" id="L21">            Menu(id = 1, name = R.string.menu_item_5, color = R.color.lightPurple),</span>
+<span class="fc" id="L22">            Menu(id = 1, name = R.string.menu_item_6, color = R.color.lightBrown)</span>
+        )
+<span class="fc" id="L24">        return listMenu</span>
+    }
+
+    fun getListNews(): LiveData&lt;List&lt;News&gt;&gt; {
+<span class="fc" id="L28">        listNews.value = listOf(</span>
+<span class="fc" id="L29">            News(),</span>
+<span class="fc" id="L30">            News(),</span>
+<span class="fc" id="L31">            News(),</span>
+<span class="fc" id="L32">            News(),</span>
+<span class="fc" id="L33">            News(),</span>
+<span class="fc" id="L34">            News(),</span>
+<span class="fc" id="L35">            News(),</span>
+<span class="fc" id="L36">            News()</span>
+        )
+<span class="fc" id="L38">        return listNews</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

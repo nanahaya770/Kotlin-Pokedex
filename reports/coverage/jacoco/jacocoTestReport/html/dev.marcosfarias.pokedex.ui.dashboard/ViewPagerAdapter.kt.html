@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ViewPagerAdapter.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.dashboard</a> &gt; <span class="el_source">ViewPagerAdapter.kt</span></div><h1>ViewPagerAdapter.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.dashboard
+
+import android.content.Context
+import androidx.fragment.app.Fragment
+import androidx.fragment.app.FragmentManager
+import androidx.fragment.app.FragmentStatePagerAdapter
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.ui.dashboard.about.AboutFragment
+import dev.marcosfarias.pokedex.ui.dashboard.evolution.EvolutionFragment
+import dev.marcosfarias.pokedex.ui.dashboard.moves.MovesFragment
+import dev.marcosfarias.pokedex.ui.dashboard.stats.StatsFragment
+
+<span class="nc" id="L13">class ViewPagerAdapter(</span>
+    supportFragmentManager: FragmentManager,
+    context: Context,
+<span class="nc" id="L16">    private val pokemonId: String</span>
+<span class="nc" id="L17">) : FragmentStatePagerAdapter(supportFragmentManager, BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT) {</span>
+
+<span class="nc" id="L19">    data class Page(val title: String, val ctor: () -&gt; Fragment)</span>
+
+    @Suppress(&quot;MoveLambdaOutsideParentheses&quot;)
+<span class="nc" id="L22">    private val pages = listOf(</span>
+<span class="nc" id="L23">        Page(</span>
+<span class="nc" id="L24">            context.getString(R.string.dashboard_tab_1),</span>
+<span class="nc" id="L25">            { AboutFragment.newInstance(pokemonId) }</span>
+        ),
+<span class="nc" id="L27">        Page(</span>
+<span class="nc" id="L28">            context.getString(R.string.dashboard_tab_2),</span>
+<span class="nc" id="L29">            { StatsFragment.newInstance(pokemonId) }</span>
+        ),
+<span class="nc" id="L31">        Page(</span>
+<span class="nc" id="L32">            context.getString(R.string.dashboard_tab_3),</span>
+<span class="nc" id="L33">            { EvolutionFragment.newInstance(pokemonId) }</span>
+        ),
+<span class="nc" id="L35">        Page(</span>
+<span class="nc" id="L36">            context.getString(R.string.dashboard_tab_4),</span>
+<span class="nc" id="L37">            { MovesFragment() }</span>
+        )
+    )
+
+    override fun getItem(position: Int): Fragment {
+<span class="nc" id="L42">        return pages[position].ctor()</span>
+    }
+
+    override fun getCount(): Int {
+<span class="nc" id="L46">        return pages.size</span>
+    }
+
+    override fun getPageTitle(position: Int): CharSequence? {
+<span class="nc" id="L50">        return pages[position].title</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>
