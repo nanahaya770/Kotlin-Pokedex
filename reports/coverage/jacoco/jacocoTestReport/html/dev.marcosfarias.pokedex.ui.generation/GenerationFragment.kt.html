@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GenerationFragment.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.generation</a> &gt; <span class="el_source">GenerationFragment.kt</span></div><h1>GenerationFragment.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.generation
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.lifecycle.Observer
+import androidx.recyclerview.widget.GridLayoutManager
+import com.google.android.material.bottomsheet.BottomSheetDialogFragment
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.databinding.FragmentGenerationBinding
+import dev.marcosfarias.pokedex.model.Generation
+import org.koin.androidx.viewmodel.ext.android.viewModel
+
+<span class="nc" id="L15">class GenerationFragment : BottomSheetDialogFragment() {</span>
+
+<span class="nc" id="L17">    private val generationViewModel: GenerationViewModel by viewModel()</span>
+
+    private var viewBinding: FragmentGenerationBinding? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+<span class="nc" id="L26">        return inflater.inflate(R.layout.fragment_generation, container, false)</span>
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+<span class="nc" id="L30">        super.onViewCreated(view, savedInstanceState)</span>
+<span class="nc" id="L31">        viewBinding = FragmentGenerationBinding.bind(view)</span>
+
+<span class="nc" id="L33">        val layoutManager = GridLayoutManager(context, 2)</span>
+<span class="nc bnc" id="L34" title="All 4 branches missed.">        viewBinding?.recyclerView?.layoutManager = layoutManager</span>
+
+<span class="nc" id="L36">        generationViewModel.getListGeneration().observe(viewLifecycleOwner, Observer {</span>
+<span class="nc" id="L37">            val pokemons: List&lt;Generation&gt; = it</span>
+<span class="nc bnc" id="L38" title="All 4 branches missed.">            viewBinding?.recyclerView?.adapter = GenerationAdapter(pokemons, view.context)</span>
+<span class="nc" id="L39">        })</span>
+<span class="nc" id="L40">    }</span>
+
+    override fun onDestroyView() {
+<span class="nc" id="L43">        viewBinding = null</span>
+<span class="nc" id="L44">        super.onDestroyView()</span>
+<span class="nc" id="L45">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

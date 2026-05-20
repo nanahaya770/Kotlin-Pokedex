@@ -1,0 +1,65 @@
+{
+    "name": "clickingOutOfBoundsGenerationIndexFails",
+    "start": 1779282347450,
+    "stop": 1779282348733,
+    "stage": "finished",
+    "description": "Ошибочный сценарий: попытка кликнуть по поколению с индексом, превышающим количество элементов (8 поколений), приводит к исключению, которое перехватывается тестом.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "c52d9572-04b3-411b-b696-0c7fd5e2887b",
+    "historyId": "c200c152d9c5301c76ef52ceeb2ad64e",
+    "fullName": "dev.marcosfarias.pokedex.GenerationScreenTest.clickingOutOfBoundsGenerationIndexFails",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "clickingOutOfBoundsGenerationIndexFails"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Ошибочный сценарий: клик по несуществующему поколению"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран выбора поколений (Generation)"
+        }
+    ]
+}

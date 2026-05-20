@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PokedexFragment.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.pokedex</a> &gt; <span class="el_source">PokedexFragment.kt</span></div><h1>PokedexFragment.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.pokedex
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.core.os.bundleOf
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Observer
+import androidx.navigation.fragment.FragmentNavigatorExtras
+import androidx.navigation.fragment.findNavController
+import androidx.recyclerview.widget.GridLayoutManager
+import com.leinardi.android.speeddial.SpeedDialView
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.databinding.FragmentPokedexBinding
+import dev.marcosfarias.pokedex.ui.generation.GenerationFragment
+import dev.marcosfarias.pokedex.ui.search.SearchFragment
+import dev.marcosfarias.pokedex.utils.PokemonColorUtil
+import org.koin.androidx.viewmodel.ext.android.viewModel
+
+<span class="nc" id="L21">class PokedexFragment : Fragment() {</span>
+
+<span class="nc" id="L23">    private val pokedexViewModel: PokedexViewModel by viewModel()</span>
+    private var viewBinding: FragmentPokedexBinding? = null
+    private var selectedPokemonId: String? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+<span class="nc bnc" id="L32" title="All 2 branches missed.">        if (selectedPokemonId != null) {</span>
+<span class="nc" id="L33">            postponeEnterTransition()</span>
+        }
+
+<span class="nc" id="L36">        return inflater.inflate(R.layout.fragment_pokedex, container, false)</span>
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+<span class="nc" id="L40">        super.onViewCreated(view, savedInstanceState)</span>
+<span class="nc bnc" id="L41" title="All 4 branches missed.">        activity?.window?.statusBarColor =</span>
+<span class="nc" id="L42">            PokemonColorUtil(view.context).convertColor(R.color.background)</span>
+
+<span class="nc" id="L44">        viewBinding = FragmentPokedexBinding.bind(view)</span>
+
+<span class="nc" id="L46">        val layoutManager = GridLayoutManager(context, 2)</span>
+<span class="nc bnc" id="L47" title="All 4 branches missed.">        viewBinding?.recyclerView?.layoutManager = layoutManager</span>
+
+<span class="nc" id="L49">        pokedexViewModel.getListPokemon().observe(viewLifecycleOwner, Observer { pokemons -&gt;</span>
+<span class="nc bnc" id="L50" title="All 4 branches missed.">            viewBinding?.recyclerView?.adapter = PokemonAdapter(</span>
+<span class="nc" id="L51">                list = pokemons,</span>
+                itemClickedListener = { pokemon, viewHolder -&gt;
+<span class="nc" id="L53">                    selectedPokemonId = pokemon.id</span>
+
+<span class="nc" id="L55">                    val extras = FragmentNavigatorExtras(</span>
+<span class="nc" id="L56">                        viewHolder.itemView to viewHolder.viewBinding.imageView.transitionName</span>
+                    )
+
+<span class="nc" id="L59">                    val bundle = bundleOf(</span>
+<span class="nc" id="L60">                        &quot;id&quot; to pokemon.id,</span>
+<span class="nc" id="L61">                        &quot;name&quot; to pokemon.name</span>
+                    )
+
+<span class="nc" id="L64">                    findNavController()</span>
+<span class="nc" id="L65">                        .navigate(</span>
+<span class="nc" id="L66">                            R.id.action_navigation_pokedex_to_navigation_dashboard,</span>
+<span class="nc" id="L67">                            bundle,</span>
+<span class="nc" id="L68">                            null,</span>
+//                            extras
+                        )
+<span class="nc" id="L71">                },</span>
+                imageLoadedListener = { pokemon, _ -&gt;
+<span class="nc bnc" id="L73" title="All 2 branches missed.">                    if (pokemon.id == selectedPokemonId) {</span>
+<span class="nc" id="L74">                        startPostponedEnterTransition()</span>
+                    }
+<span class="nc" id="L76">                })</span>
+<span class="nc bnc" id="L77" title="All 4 branches missed.">            if (pokemons.isNotEmpty()){</span>
+<span class="nc bnc" id="L78" title="All 4 branches missed.">                viewBinding?.progressBar?.visibility = View.GONE</span>
+            }
+<span class="nc" id="L80">        })</span>
+
+<span class="nc bnc" id="L82" title="All 2 branches missed.">        val speedDialView = viewBinding?.speedDial</span>
+<span class="nc bnc" id="L83" title="All 2 branches missed.">        speedDialView?.inflate(R.menu.menu_pokedex)</span>
+<span class="nc bnc" id="L84" title="All 2 branches missed.">        speedDialView?.setOnActionSelectedListener(SpeedDialView.OnActionSelectedListener { actionItem -&gt;</span>
+<span class="nc bnc" id="L85" title="All 3 branches missed.">            when (actionItem.id) {</span>
+                R.id.menuAllGen -&gt; {
+<span class="nc" id="L87">                    showAllGen()</span>
+<span class="nc" id="L88">                    speedDialView.close()</span>
+<span class="nc" id="L89">                    return@OnActionSelectedListener true</span>
+                }
+                R.id.menuSearch -&gt; {
+<span class="nc" id="L92">                    showSearch()</span>
+<span class="nc" id="L93">                    speedDialView.close()</span>
+<span class="nc" id="L94">                    return@OnActionSelectedListener true</span>
+                }
+                else -&gt; {
+<span class="nc" id="L97">                    speedDialView.close()</span>
+<span class="nc" id="L98">                    return@OnActionSelectedListener true</span>
+                }
+            }
+        })
+<span class="nc" id="L102">    }</span>
+
+    private fun showAllGen() {
+<span class="nc" id="L105">        val dialog = GenerationFragment()</span>
+<span class="nc" id="L106">        dialog.show(childFragmentManager, &quot;&quot;)</span>
+<span class="nc" id="L107">    }</span>
+
+    private fun showSearch() {
+<span class="nc" id="L110">        val dialog = SearchFragment()</span>
+<span class="nc" id="L111">        dialog.show(childFragmentManager, &quot;&quot;)</span>
+<span class="nc" id="L112">    }</span>
+
+    override fun onDestroyView() {
+<span class="nc" id="L115">        viewBinding = null</span>
+<span class="nc" id="L116">        super.onDestroyView()</span>
+<span class="nc" id="L117">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

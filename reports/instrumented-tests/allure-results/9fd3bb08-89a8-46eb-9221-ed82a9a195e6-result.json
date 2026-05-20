@@ -1,0 +1,65 @@
+{
+    "name": "speedDialFabIsVisible",
+    "start": 1779282335525,
+    "stop": 1779282336801,
+    "stage": "finished",
+    "description": "Проверяет, что плавающая кнопка действий (SpeedDial) отображается на экране.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "9fd3bb08-89a8-46eb-9221-ed82a9a195e6",
+    "historyId": "afd3c2e27a118fc5e397d75f2d061da7",
+    "fullName": "dev.marcosfarias.pokedex.PokedexScreenTest.speedDialFabIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "speedDialFabIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение FAB-кнопки фильтрации"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран списка покемонов (Pokedex)"
+        }
+    ]
+}

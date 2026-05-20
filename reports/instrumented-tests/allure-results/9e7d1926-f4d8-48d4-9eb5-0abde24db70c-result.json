@@ -1,0 +1,65 @@
+{
+    "name": "titleIsDisplayedWithCorrectText",
+    "start": 1779282351474,
+    "stop": 1779282352865,
+    "stage": "finished",
+    "description": "Проверяет, что заголовок главного экрана отображается с корректным текстом.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "9e7d1926-f4d8-48d4-9eb5-0abde24db70c",
+    "historyId": "ef0902a94bc93faebfcb5a5363ce8f5a",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.titleIsDisplayedWithCorrectText",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "titleIsDisplayedWithCorrectText"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение заголовка экрана"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}

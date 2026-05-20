@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>EvolutionAdapter.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.dashboard.evolution</a> &gt; <span class="el_source">EvolutionAdapter.kt</span></div><h1>EvolutionAdapter.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.dashboard.evolution
+
+import android.content.Context
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.core.view.isVisible
+import androidx.recyclerview.widget.RecyclerView
+import dev.marcosfarias.pokedex.GlideApp
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.databinding.ItemPokemonBinding
+import dev.marcosfarias.pokedex.model.Pokemon
+import dev.marcosfarias.pokedex.utils.PokemonColorUtil
+
+<span class="nc" id="L17">class EvolutionAdapter(</span>
+<span class="nc" id="L18">    private val context: Context</span>
+<span class="nc" id="L19">) : RecyclerView.Adapter&lt;EvolutionAdapter.ViewHolder&gt;() {</span>
+
+<span class="nc" id="L21">    private val list = arrayListOf&lt;Pokemon&gt;()</span>
+
+    fun setList(list: List&lt;Pokemon&gt;) {
+<span class="nc" id="L24">        this.list.clear()</span>
+<span class="nc" id="L25">        this.list.addAll(list)</span>
+<span class="nc" id="L26">    }</span>
+
+<span class="nc" id="L28">    class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {</span>
+
+<span class="nc" id="L30">        private val viewBinding = ItemPokemonBinding.bind(itemView)</span>
+
+        fun bindView(item: Pokemon) {
+<span class="nc" id="L33">            viewBinding.textViewName.text = item.name</span>
+<span class="nc" id="L34">            viewBinding.textViewID.text = item.id</span>
+
+<span class="nc" id="L36">            val color = PokemonColorUtil(itemView.context).getPokemonColor(item.typeofpokemon)</span>
+<span class="nc" id="L37">            viewBinding.relativeLayoutBackground.background.colorFilter =</span>
+<span class="nc" id="L38">                PorterDuffColorFilter(color, PorterDuff.Mode.SRC_ATOP)</span>
+
+<span class="nc bnc" id="L40" title="All 2 branches missed.">            item.typeofpokemon?.getOrNull(0).let { firstType -&gt;</span>
+<span class="nc" id="L41">                viewBinding.textViewType3.text = firstType</span>
+<span class="nc bnc" id="L42" title="All 2 branches missed.">                viewBinding.textViewType3.isVisible = firstType != null</span>
+<span class="nc" id="L43">            }</span>
+
+<span class="nc bnc" id="L45" title="All 2 branches missed.">            item.typeofpokemon?.getOrNull(1).let { secondType -&gt;</span>
+<span class="nc" id="L46">                viewBinding.textViewType2.text = secondType</span>
+<span class="nc bnc" id="L47" title="All 2 branches missed.">                viewBinding.textViewType2.isVisible = secondType != null</span>
+<span class="nc" id="L48">            }</span>
+
+<span class="nc bnc" id="L50" title="All 2 branches missed.">            item.typeofpokemon?.getOrNull(2).let { thirdType -&gt;</span>
+<span class="nc" id="L51">                viewBinding.textViewType1.text = thirdType</span>
+<span class="nc bnc" id="L52" title="All 2 branches missed.">                viewBinding.textViewType1.isVisible = thirdType != null</span>
+<span class="nc" id="L53">            }</span>
+
+<span class="nc" id="L55">            GlideApp.with(itemView.context)</span>
+<span class="nc" id="L56">                .load(item.imageurl)</span>
+<span class="nc" id="L57">                .placeholder(android.R.color.transparent)</span>
+<span class="nc" id="L58">                .into(viewBinding.imageView)</span>
+<span class="nc" id="L59">        }</span>
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+<span class="nc" id="L63">        val view = LayoutInflater.from(context).inflate(R.layout.item_pokemon, parent, false)</span>
+<span class="nc" id="L64">        return ViewHolder(view)</span>
+    }
+
+    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+<span class="nc" id="L68">        val item = list[position]</span>
+<span class="nc" id="L69">        holder.bindView(item)</span>
+<span class="nc" id="L70">    }</span>
+
+    override fun getItemCount(): Int {
+<span class="nc" id="L73">        return list.size</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

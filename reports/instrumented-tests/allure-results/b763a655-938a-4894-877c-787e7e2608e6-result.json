@@ -1,0 +1,65 @@
+{
+    "name": "firstMenuItemIsDisplayedAndClickable",
+    "start": 1779282352875,
+    "stop": 1779282354456,
+    "stage": "finished",
+    "description": "Проверяет, что первый пункт меню содержит корректный текст и доступен для взаимодействия.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "b763a655-938a-4894-877c-787e7e2608e6",
+    "historyId": "269b4037b4e7f7c11c96e36c6c4d6457",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.firstMenuItemIsDisplayedAndClickable",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "firstMenuItemIsDisplayedAndClickable"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение первого пункта меню"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}

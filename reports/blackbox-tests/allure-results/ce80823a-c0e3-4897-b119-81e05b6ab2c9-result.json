@@ -1,0 +1,65 @@
+{
+    "name": "searchActionOpensSearchBottomSheet",
+    "start": 1779285500333,
+    "stop": 1779285505582,
+    "stage": "finished",
+    "description": "Проверяет сценарий открытия нижнего экрана поиска через кнопку действий на экране списка покемонов.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "ce80823a-c0e3-4897-b119-81e05b6ab2c9",
+    "historyId": "b81cd550bb1a75c927b10c1efedebc16",
+    "fullName": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest.searchActionOpensSearchBottomSheet",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex.blackbox"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "searchActionOpensSearchBottomSheet"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.blackbox.BlackBoxScenariosTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Открытие поиска из Pokedex"
+        },
+        {
+            "name": "epic",
+            "value": "Сценарные black-box тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Основные пользовательские маршруты через Ui Automator"
+        }
+    ]
+}

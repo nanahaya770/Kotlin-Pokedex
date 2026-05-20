@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>MenuAdapter.kt</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">app</a> &gt; <a href="index.source.html" class="el_package">dev.marcosfarias.pokedex.ui.home</a> &gt; <span class="el_source">MenuAdapter.kt</span></div><h1>MenuAdapter.kt</h1><pre class="source lang-java linenums">package dev.marcosfarias.pokedex.ui.home
+
+import android.content.Context
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.navigation.findNavController
+import androidx.recyclerview.widget.RecyclerView
+import dev.marcosfarias.pokedex.R
+import dev.marcosfarias.pokedex.databinding.ItemMenuBinding
+import dev.marcosfarias.pokedex.model.Menu
+import dev.marcosfarias.pokedex.utils.PokemonColorUtil
+
+<span class="nc" id="L16">class MenuAdapter(</span>
+<span class="nc" id="L17">    private val list: List&lt;Menu&gt;,</span>
+<span class="nc" id="L18">    private val context: Context</span>
+<span class="nc" id="L19">) : RecyclerView.Adapter&lt;MenuAdapter.ViewHolder&gt;() {</span>
+
+<span class="nc" id="L21">    class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {</span>
+<span class="nc" id="L22">        private val viewBinding = ItemMenuBinding.bind(itemView)</span>
+        fun bindView(item: Menu) {
+<span class="nc" id="L24">            viewBinding.textViewName.text = itemView.context.getString(item.name)</span>
+
+<span class="nc" id="L26">            val color = PokemonColorUtil(itemView.context).convertColor(item.color)</span>
+<span class="nc" id="L27">            viewBinding.relativeLayoutBackground.background.colorFilter =</span>
+<span class="nc" id="L28">                PorterDuffColorFilter(color, PorterDuff.Mode.SRC_ATOP)</span>
+
+<span class="nc" id="L30">            itemView.setOnClickListener {</span>
+<span class="nc" id="L31">                it.findNavController().navigate(R.id.action_navigation_home_to_navigation_pokedex)</span>
+<span class="nc" id="L32">            }</span>
+<span class="nc" id="L33">        }</span>
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+<span class="nc" id="L37">        val view = LayoutInflater.from(context).inflate(R.layout.item_menu, parent, false)</span>
+<span class="nc" id="L38">        return ViewHolder(view)</span>
+    }
+
+    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+<span class="nc" id="L42">        val item = list[position]</span>
+<span class="nc" id="L43">        holder.bindView(item)</span>
+<span class="nc" id="L44">    }</span>
+
+    override fun getItemCount(): Int {
+<span class="nc" id="L47">        return list.size</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

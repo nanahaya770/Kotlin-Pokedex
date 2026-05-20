@@ -1,0 +1,65 @@
+{
+    "name": "generationRecyclerViewIsVisible",
+    "start": 1779282350288,
+    "stop": 1779282351463,
+    "stage": "finished",
+    "description": "Проверяет, что RecyclerView со списком поколений отображается в диалоге выбора поколений.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "95b00d29-7436-48f3-95ca-2f57436e6db5",
+    "historyId": "7461742aa4f499757ed6296d73ad1085",
+    "fullName": "dev.marcosfarias.pokedex.GenerationScreenTest.generationRecyclerViewIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "generationRecyclerViewIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение списка поколений"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран выбора поколений (Generation)"
+        }
+    ]
+}

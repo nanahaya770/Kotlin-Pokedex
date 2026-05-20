@@ -4,6 +4,7 @@ plugins {
     id("kotlin-parcelize")
     id("kotlin-kapt")
     id("androidx.navigation.safeargs.kotlin")
+    id("io.qameta.allure") version "2.11.2"
 }
 apply(from = "../ktlint.gradle.kts")
 
@@ -16,7 +17,7 @@ android {
         targetSdk = 33
         versionCode = 1
         versionName = "1.0"
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunner = "io.qameta.allure.android.runners.AllureAndroidJUnitRunner"
     }
     buildTypes {
         getByName("release") {
@@ -37,10 +38,13 @@ android {
     buildFeatures {
         viewBinding = true
     }
+
     namespace = "dev.marcosfarias.pokedex"
 }
 
 dependencies {
+    val ktorVersion = "2.3.11"
+
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
 
     // Architecture

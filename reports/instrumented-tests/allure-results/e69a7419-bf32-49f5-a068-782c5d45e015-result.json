@@ -1,0 +1,65 @@
+{
+    "name": "unknownTabIsNotDisplayed",
+    "start": 1779282340986,
+    "stop": 1779282342284,
+    "stage": "finished",
+    "description": "Проверяет, что на экране детальной карточки не появляется вкладка с произвольным невалидным названием.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "e69a7419-bf32-49f5-a068-782c5d45e015",
+    "historyId": "eb810edd3f3ea0372f14910ab6434898",
+    "fullName": "dev.marcosfarias.pokedex.DashboardScreenTest.unknownTabIsNotDisplayed",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "unknownTabIsNotDisplayed"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Ошибочный сценарий: неизвестная вкладка не отображается"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран детальной карточки покемона (Dashboard)"
+        }
+    ]
+}

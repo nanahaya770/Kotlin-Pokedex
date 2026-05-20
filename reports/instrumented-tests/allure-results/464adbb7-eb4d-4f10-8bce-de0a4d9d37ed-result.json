@@ -1,0 +1,65 @@
+{
+    "name": "tabLayoutIsVisible",
+    "start": 1779282344961,
+    "stop": 1779282346174,
+    "stage": "finished",
+    "description": "Проверяет, что TabLayout с вкладками About, Stats, Evolution, Moves отображается на экране.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "464adbb7-eb4d-4f10-8bce-de0a4d9d37ed",
+    "historyId": "6b8a93d6bcb038936d46e52ee2fc8059",
+    "fullName": "dev.marcosfarias.pokedex.DashboardScreenTest.tabLayoutIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "tabLayoutIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.DashboardScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение вкладок (TabLayout)"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран детальной карточки покемона (Dashboard)"
+        }
+    ]
+}
