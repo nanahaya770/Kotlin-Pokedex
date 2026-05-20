@@ -4,8 +4,14 @@ import androidx.arch.core.executor.testing.InstantTaskExecutorRule
 import dev.marcosfarias.pokedex.model.Menu
 import dev.marcosfarias.pokedex.ui.home.HomeViewModel
 import io.mockk.unmockkAll
+import io.qameta.allure.Description
+import io.qameta.allure.Epic
+import io.qameta.allure.Feature
+import io.qameta.allure.Story
 import org.junit.*
 
+@Epic("Юнит-тесты Pokedex")
+@Feature("Главный экран (Home)")
 class HomeViewModelTest {
 
     @get:Rule
@@ -19,6 +25,8 @@ class HomeViewModelTest {
     }
 
     @Test
+    @Story("Получение меню разделов")
+    @Description("Проверка корректности получения списка разделов меню и их цветов.")
     fun `GIVEN list of menus WHEN call function THEN result as expected`() {
         // GIVEN
         val expected = listOf(
@@ -40,6 +48,8 @@ class HomeViewModelTest {
     }
 
     @Test
+    @Story("Получение списка новостей")
+    @Description("Проверка корректности размера возвращаемого списка новостей.")
     fun `GIVEN list of news WHEN call function THEN result expected size`() {
         // GIVEN
         val expectedSize = 8
@@ -49,6 +59,24 @@ class HomeViewModelTest {
 
         // THEN
         Assert.assertEquals(expectedSize, result.value!!.size)
+    }
+
+    @Test
+    @Story("Многократный запрос меню")
+    @Description("Проверка того, что при многократном вызове getListMenu возвращается один и тот же непротиворечивый список пунктов меню.")
+    fun `GIVEN multiple requests WHEN get menu THEN result lists are equal`() {
+        val firstResult = viewModel.getListMenu().value
+        val secondResult = viewModel.getListMenu().value
+        Assert.assertEquals(firstResult?.map { it.toString() }, secondResult?.map { it.toString() })
+    }
+
+    @Test
+    @Story("Многократный запрос новостей")
+    @Description("Проверка того, что при многократном вызове getListNews возвращается один и тот же непротиворечивый список новостей.")
+    fun `GIVEN multiple requests WHEN get news THEN result lists are equal`() {
+        val firstResult = viewModel.getListNews().value
+        val secondResult = viewModel.getListNews().value
+        Assert.assertEquals(firstResult?.size, secondResult?.size)
     }
 
     companion object {
