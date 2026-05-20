@@ -1,0 +1,65 @@
+{
+    "name": "clickingNonExistentMenuItemFails",
+    "start": 1779282355737,
+    "stop": 1779282357031,
+    "stage": "finished",
+    "description": "Ошибочный сценарий: попытка найти несуществующий пункт меню приводит к исключению PerformException, которое перехватывается тестом.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "9b2d4572-a9dc-4bbe-9466-5c2c4e2eebed",
+    "historyId": "bdae0d393d9b1e2327563356439ca2e",
+    "fullName": "dev.marcosfarias.pokedex.HomeScreenTest.clickingNonExistentMenuItemFails",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "clickingNonExistentMenuItemFails"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.HomeScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Ошибочный сценарий: клик по несуществующему тексту в меню"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Главный экран (Home)"
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "name": "generationDialogTitleIsDisplayed",
+    "start": 1779282346189,
+    "stop": 1779282347442,
+    "stage": "finished",
+    "description": "Проверяет, что заголовок диалога выбора поколений содержит корректный текст.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "e59c93bb-3eed-4a5f-9183-3aa8b74ddb34",
+    "historyId": "906a9f6cd76483118eac778c79ac1c7d",
+    "fullName": "dev.marcosfarias.pokedex.GenerationScreenTest.generationDialogTitleIsDisplayed",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "generationDialogTitleIsDisplayed"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Заголовок диалога поколений"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран выбора поколений (Generation)"
+        }
+    ]
+}

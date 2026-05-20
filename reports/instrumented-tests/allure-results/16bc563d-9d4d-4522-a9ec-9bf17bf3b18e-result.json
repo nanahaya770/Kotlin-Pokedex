@@ -1,0 +1,65 @@
+{
+    "name": "firstGenerationItemIsClickable",
+    "start": 1779282348750,
+    "stop": 1779282350278,
+    "stage": "finished",
+    "description": "Проверяет, что первый элемент списка поколений можно нажать.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "16bc563d-9d4d-4522-a9ec-9bf17bf3b18e",
+    "historyId": "c211a9455c559eed077f54496c1e3715",
+    "fullName": "dev.marcosfarias.pokedex.GenerationScreenTest.firstGenerationItemIsClickable",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "firstGenerationItemIsClickable"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.GenerationScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Клик по первому поколению"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран выбора поколений (Generation)"
+        }
+    ]
+}

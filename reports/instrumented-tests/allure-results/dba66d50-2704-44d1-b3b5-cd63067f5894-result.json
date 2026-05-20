@@ -1,0 +1,65 @@
+{
+    "name": "pokemonListRecyclerViewIsVisible",
+    "start": 1779282333148,
+    "stop": 1779282335477,
+    "stage": "finished",
+    "description": "Проверяет, что RecyclerView со списком покемонов отображается на экране.",
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "dba66d50-2704-44d1-b3b5-cd63067f5894",
+    "historyId": "ccb0c95be0f79ed28d158c8dfff35d5c",
+    "fullName": "dev.marcosfarias.pokedex.PokedexScreenTest.pokemonListRecyclerViewIsVisible",
+    "labels": [
+        {
+            "name": "package",
+            "value": "dev.marcosfarias.pokedex"
+        },
+        {
+            "name": "testClass",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "pokemonListRecyclerViewIsVisible"
+        },
+        {
+            "name": "suite",
+            "value": "dev.marcosfarias.pokedex.PokedexScreenTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: io.qameta.allure.android.runners.AllureAndroidJUnitRunner(66)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "story",
+            "value": "Отображение списка покемонов"
+        },
+        {
+            "name": "epic",
+            "value": "Инструментальные тесты Pokedex"
+        },
+        {
+            "name": "feature",
+            "value": "Экран списка покемонов (Pokedex)"
+        }
+    ]
+}
